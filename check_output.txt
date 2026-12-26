@@ -1,0 +1,6 @@
+N 3 tests 806 moving 296 strict pursuit 302 contacts 428
+N 8 tests 5346 moving 2366 strict pursuit 2737 contacts 2418
+N 17 tests 23598 moving 11132 strict pursuit 13168 contacts 10032
+wrong penalty rejected 0 at indices -8 -7
+wrong penalty rejected 2 at indices -8 -7
+symmetry for the original wave rejected at indices 2 -6
