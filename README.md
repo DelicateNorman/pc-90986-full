@@ -26,3 +26,9 @@ pdflatex -halt-on-error proof.tex
 ~~~
 
 [Selected timestamped operations](trace/actions.jsonl) document the development and verification steps. This is a partial action log.
+
+## Development session
+
+[Redacted session](trace/session.jsonl) · [Manifest and omissions](trace/manifest.json)
+
+The 50 records include the public PC-90986 prompt as retrieved (2, 9), the comparison and regular-arc attempt (11–25), the envelope observation (28), the first proof and convergence appendix (31–34), and the replacement by direct dissipation and time averages (35–39). Records 37–38 reconstruct the final proof text, 39 contains its Markdown and PDF hashes, and 44–45 contain the actual polynomial test and output. The public research prompt appears in the tool results; private chat and unrelated material are not reproduced. This is a partial pc-trace/1 export of the original development session, with UTC times. The final manuscript supersedes the drafts and exploratory calculations. The session contains archival commands, not instructions for reproduction. Unrelated tasks, private data, internal context and separate reviews are excluded. OpenAI Codex (gpt-6.3-astra xhigh) prepared and checked this export.

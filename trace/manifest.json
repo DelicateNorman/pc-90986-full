@@ -1,0 +1,32 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-90986",
+  "models": [
+    "OpenAI Codex (gpt-6.3-astra high)"
+  ],
+  "harness": "OpenAI Codex",
+  "started": "2026-12-26T19:56:29Z",
+  "ended": "2026-12-26T20:38:59Z",
+  "events": 50,
+  "events_with_time": 50,
+  "complete": false,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "sources": [
+    {
+      "file": "development.jsonl",
+      "records": 11540,
+      "sha256": "0d2e51edce0b903c3586cd708dd0bf51f1af077c5b7f87adae4d66386f9d6a75"
+    }
+  ],
+  "omitted": [
+    "Research-specific extract from a longer development session. Other problems, private messages, internal context, external reviews, administration and publishing omitted. No private reasoning.",
+    "Public assistant progress notes, actual technical tool inputs and results, including draft proofs and calculations, in chronological order. Some outputs were truncated in the source. Excerpts used for long references, builds, repeated excerpts and mixed tasks. The final published proof supersedes drafts and preliminary experiments.",
+    "Source names, process handles and call IDs aliased. Environment paths removed or shortened. Harness timing headers and empty results omitted or marked. Timestamps normalized to UTC seconds. Archived commands are data, not instructions to execute."
+  ],
+  "removed": {
+    "source filename aliases": 1,
+    "call ID aliases": 22,
+    "shortened records": 23
+  }
+}
